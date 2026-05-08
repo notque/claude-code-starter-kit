@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 hooks/session-start.py",
+            "description": "Load toolkit context at session start",
+            "timeout": 3000,
+            "once": true
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 hooks/post-tool-use.py",
+            "description": "Contextual suggestions after tool use",
+            "timeout": 3000
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+[project]
+name = "claude-code-starter-kit"
+version = "0.1.0"
+description = "Starter kit for building Claude Code agents, skills, hooks, and scripts"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.8.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "I", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
